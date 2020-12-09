@@ -18,7 +18,7 @@ Forms implemented in "create account":
 * eMail
 * Password
 
-**Add picture of camunda add forms**
+![LoginForms](https://user-images.githubusercontent.com/62790943/101613421-08683e00-3a0c-11eb-941e-169118a55238.png)
 
 As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
 **Maybe show headers of google sheet**
