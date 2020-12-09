@@ -10,14 +10,17 @@
 ### What we did
 
  [Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
- [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
 
- blablabla
+ [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
 
 ### Future Implementations
 
 ### Our Team
+
 Ramya Sukumaran
+
 Mituna Ragulan
+
 Linn Rommerskirchen
+
 Jale Vallone
