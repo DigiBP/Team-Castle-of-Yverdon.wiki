@@ -1,3 +1,6 @@
+# Login Process: Service Integration
+
+## Step 1: Camunda Modeler
 To start digitalizing the process we wanted to integrate a Service in the Login Process of the Digital Pharmacy. See below the Login Process in Camunda:
 
 
@@ -20,6 +23,8 @@ Forms implemented in "create account":
 
 ![LoginForms](https://user-images.githubusercontent.com/62790943/101613421-08683e00-3a0c-11eb-941e-169118a55238.png)
 
+## Step 2: Integromat and Google Sheet
+
 As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
 **Maybe show headers of google sheet**
 
@@ -32,6 +37,7 @@ As a third module the "Text Aggregator" was used to put all the information in o
 
 **Show information in last webhook tool**
 
+## Step 3: Postman
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
 
 ![PostmanPostLogin1](https://user-images.githubusercontent.com/62790943/101613561-3057a180-3a0c-11eb-9a51-e0fa6486398d.png)
@@ -40,6 +46,7 @@ In the tab "Body" the relevant code was implemented to see if the variables are 
 
 **add response login request postman inkl. body**
 
+## Step 4: Back to Camunda Modeler
 Back in Camunda a Service Task "LoginData" was added in the process. There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to the Integromat process.
 
 1. url
