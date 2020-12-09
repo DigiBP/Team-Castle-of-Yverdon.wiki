@@ -1,6 +1,4 @@
-# myMedication
-
-## Introduction
+## Introduction to myMedication
 
 ### Models
 
