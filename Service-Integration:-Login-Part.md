@@ -34,7 +34,7 @@ As a third module the "Text Aggregator" was used to put all the information in o
 
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
 
-**Add screenshot 1 postman login**
+![PostmanPostLogin1](https://user-images.githubusercontent.com/62790943/101613561-3057a180-3a0c-11eb-9a51-e0fa6486398d.png)
 
 In the tab "Body" the relevant code was implemented to see if the variables are connected. When sending the request we received the following output and could start implementing the process into Camunda.
 
