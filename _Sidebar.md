@@ -1,17 +1,18 @@
 # myMedication
 
-## [Introduction]
+## Introduction
 
-## As-is Model
+### Models
 
-## To-be Model
+ As-is Model
 
-## What we did
+ To-be Model
 
-### Login Process
+### What we did
 
-### Add Medication Process
+ Login Process
+ Add Medication Process
 
-### blabla
+ blablabla
 
-## Future Implementations
+### Future Implementations
