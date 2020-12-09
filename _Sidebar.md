@@ -13,6 +13,8 @@
 
  [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
 
+ [Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
+
 ### Future Implementations
 
 ### Our Team
