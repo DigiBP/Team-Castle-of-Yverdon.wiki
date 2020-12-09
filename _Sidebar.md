@@ -1,6 +1,2 @@
-# Overview
-### [QuickStart] 
-
- [Header 2.1]	
-
- [Header 2.2]
+# Welcome to the Team Castle of Yverdon wiki!
+##
