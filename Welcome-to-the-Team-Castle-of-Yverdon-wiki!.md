@@ -6,7 +6,7 @@ Imagine you have just been to the doctor and you can directly check out the near
 2. To-be Model
 3. What we did
 
-    3.1 Login Process
+    [3.1 Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
 
     3.2 Availablity
 
