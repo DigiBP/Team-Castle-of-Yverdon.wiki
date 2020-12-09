@@ -1,5 +1,5 @@
 # Overview
-### [Welcome to the Team Castle of Yverdon wiki!] 
+### [QuickStart] 
 
  [Header 2.1]	
 
