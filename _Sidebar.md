@@ -1,4 +1,5 @@
-## Introduction to myMedication
+## Welcome
+### [Introduction to myMedication](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Welcome-to-the-Team-Castle-of-Yverdon-wiki!)
 
 ### Models
 
@@ -14,3 +15,9 @@
  blablabla
 
 ### Future Implementations
+
+### Our Team
+Ramya Sukumaran
+Mituna Ragulan
+Linn Rommerskirchen
+Jale Vallone
