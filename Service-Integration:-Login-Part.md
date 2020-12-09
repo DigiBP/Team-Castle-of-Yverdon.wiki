@@ -1,0 +1,58 @@
+To start digitalizing the process we wanted to integrate a Service in the Login Process of the Digital Pharmacy. See below the Login Process in Camunda:
+
+
+**Add picture of camunda model login**
+
+To start the process a boolean was used to determine if the person accessing the process is an existing user or if a new account has to be created. This was achieved by using the following expression after the gateway.
+
+**Add picture of camunda login boolean**
+
+When choosing the option "No" a new account will be created. We used the Service Integration to build a database with all the client data in a Google Sheet. In the User Task "create account" we added a list of forms to get the nessecary information from the customer.
+
+Forms implemented in "create account":
+* firstname
+* lastname
+* address
+* ZIPCode
+* City
+* eMail
+* Password
+
+**Add picture of camunda add forms**
+
+As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
+**Maybe show headers of google sheet**
+
+**Add picture of whole integromat login process**
+
+For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name: **XYZ**. This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row". All the required fields were filled out as per the screenshot below.
+**show information add a row google sheet module integromat**
+
+As a third module the "Text Aggregator" was used to put all the information in one file. To end the process the module "Webhook response" was used.
+
+**Show information in last webhook tool**
+
+To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
+
+**Add screenshot 1 postman login**
+
+In the tab "Body" the relevant code was implemented to see if the variables are connected. When sending the request we received the following output and could start implementing the process into Camunda.
+
+**add response login request postman inkl. body**
+
+Back in Camunda a Service Task "LoginData" was added in the process. There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to the Integromat process.
+
+1. url
+**add picture url information**
+2. payload
+**add picture information** 
+For the Script the following Code was used:
+out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
+}); 
+3. headers
+**add picture**
+4. method
+**add picture**
+
+The whole process was then deployed to the Herokuapp and tested and works as planned. From this we went on the digitalize the process further.
+
