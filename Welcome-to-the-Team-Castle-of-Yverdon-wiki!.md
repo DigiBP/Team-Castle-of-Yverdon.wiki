@@ -4,7 +4,8 @@ Imagine you have just been to the doctor and you can directly check out the near
 
 1. [As-is Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/As--is-Model)
 
-2. To-be Model
+2. [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Process)
+
 3. What we did
 
     3.1 [Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
