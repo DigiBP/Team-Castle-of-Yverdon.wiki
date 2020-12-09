@@ -7,4 +7,4 @@ In case, the drug is not available in the pharmacy, the patient has to search fo
 
 ### Camunda Model of current process
 
-![AsisModelCamunda](https://user-images.githubusercontent.com/62790943/101616982-554e1380-3a10-11eb-8bef-0ce13fb2a18c.png)
+![AsisModelCamunda](https://user-images.githubusercontent.com/62790943/101617119-8890a280-3a10-11eb-9432-6820aab1e77f.png)
