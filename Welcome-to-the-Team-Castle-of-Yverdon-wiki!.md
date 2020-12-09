@@ -12,6 +12,6 @@ Imagine you have just been to the doctor and you can directly check out the near
 
     3.2. [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
  
-    3.3 blabla
+    3.3  [Prototype](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=-4082%2C-567%2C0.7555171251296997&scaling=scale-down)
 
 4. Future Implementations
