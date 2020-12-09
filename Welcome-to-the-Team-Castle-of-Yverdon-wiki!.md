@@ -10,8 +10,7 @@ Imagine you have just been to the doctor and you can directly check out the near
     [3.1 Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
 
     [3.2. Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
-
-
+ 
     3.3 blabla
 
 4. Future Implemenations
