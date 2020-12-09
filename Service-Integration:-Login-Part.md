@@ -5,7 +5,7 @@ To start digitalizing the process we wanted to integrate a Service in the Login 
 
 To start the process a boolean was used to determine if the person accessing the process is an existing user or if a new account has to be created. This was achieved by using the following expression after the gateway.
 
-**Add picture of camunda login boolean**
+![LoginBoolean](https://user-images.githubusercontent.com/62790943/101613297-e373cb00-3a0b-11eb-8f11-d822411c909c.png)
 
 When choosing the option "No" a new account will be created. We used the Service Integration to build a database with all the client data in a Google Sheet. In the User Task "create account" we added a list of forms to get the nessecary information from the customer.
 
