@@ -10,9 +10,9 @@ As described in the previous processes, we also started the Integromat scenario 
 
 ![Integromat_CustomerWebhook](https://user-images.githubusercontent.com/73234383/101754437-0669b200-3ad4-11eb-9132-5527724352ae.png)
 
-The second module is the **Google Sheets - Get a Cell**. In this module, we *get* the cell, in which the key from the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)) is stored in. The key is stored in the cell A1 in the Google Sheet's spreadsheet [MedicineList](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=1216400573).
+The second module is the **Google Sheets - Get a Cell**. In this module, we *get* the cell, in which the freshly updated key from the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)) is stored in. Each new medication is stored with the user in the profile list in the cell A1 in the Google Sheet's spreadsheet [MedicineList](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=699696812).
 
-Now, as we have the key we can search
+Now, as we have the updated key, we can search for the row 
 
 ![Overview_GetMedicationProcess](https://user-images.githubusercontent.com/73234383/101751466-96a5f800-3ad0-11eb-9001-3ab1e327709d.png)
 
