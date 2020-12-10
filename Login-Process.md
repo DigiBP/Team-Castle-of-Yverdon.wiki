@@ -9,7 +9,7 @@ To start the process a boolean was used to determine if the person accessing the
 
 ![LoginBoolean](https://user-images.githubusercontent.com/62790943/101613297-e373cb00-3a0b-11eb-8f11-d822411c909c.png)
 
-When choosing the option "No" a new account will be created. We used the Service Integration to build a database with all the client data in a Google Sheet. In the User Task "create account" we added a list of forms to get the nessecary information from the customer.
+When choosing the option "No" a new account will be created. We used the Service Integration to build a database with all the client data in a Google Sheet. In the User Task "create account" we added a list of forms to get the necessary information from the customer.
 
 Forms implemented in "create account":
 * firstname
@@ -25,18 +25,23 @@ Forms implemented in "create account":
 ## Step 2: Service Integration with Integromat using a Google Sheet
 
 As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
-![GoogleSheetProfileListHeaders](https://user-images.githubusercontent.com/62790943/101751049-1a131980-3ad0-11eb-9a67-4d7434911228.png)
+
 
 After the Google Sheet has been set up a new Scenario in Integromat was built. See the overview and a more detailed description of each tool below.
 
-**Add picture of whole integromat login process**
+![IntegromatLogin](https://user-images.githubusercontent.com/62790943/101751768-f3091780-3ad0-11eb-8390-8110347d73bc.png)
 
-For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name: **XYZ**. This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row". All the required fields were filled out as per the screenshot below.
-**show information add a row google sheet module integromat**
+For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name "login-myMedication". This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row". All the required fields were filled out as per the screenshot below.
 
-As a third module the "Text Aggregator" was used to put all the information in one file. To end the process the module "Webhook response" was used.
+![IntegromatLoginGoogle](https://user-images.githubusercontent.com/62790943/101752014-467b6580-3ad1-11eb-8a0e-f0f3f0ed1c60.png)
 
-**Show information in last webhook tool**
+As a third module the "Text Aggregator" was used to put all the information in one file.
+
+![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101752056-54c98180-3ad1-11eb-956e-16e283d659a0.png)
+
+To end the process the module "Webhook response" was used.
+
+![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101752105-5f841680-3ad1-11eb-81ed-b70e13019041.png)
 
 ## Step 3: Postman
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
