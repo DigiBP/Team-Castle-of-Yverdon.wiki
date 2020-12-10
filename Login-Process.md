@@ -53,8 +53,8 @@ Back in Camunda a Service Task "LoginData" was added in the process. There we us
 2. payload
 **add picture information** 
 For the Script the following Code was used:
-out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
-}); 
+`out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
+});`
 3. headers
 **add picture**
 4. method
