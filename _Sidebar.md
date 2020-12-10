@@ -7,7 +7,7 @@
 
  [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Process)
 
-### What we did
+### Technical Implementation - What we did
 
  [Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
 
