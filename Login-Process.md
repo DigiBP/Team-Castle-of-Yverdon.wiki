@@ -26,6 +26,7 @@ Forms implemented in "create account":
 
 As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
 
+![GoogleSheetProfileListHeaders](https://user-images.githubusercontent.com/62790943/101752964-63fcff00-3ad2-11eb-980f-fd97bbf7a130.png)
 
 After the Google Sheet has been set up a new Scenario in Integromat was built. See the overview and a more detailed description of each tool below.
 
