@@ -46,7 +46,7 @@ In the tab "Body" the relevant code was implemented to see if the variables are 
 **add response login request postman inkl. body**
 
 ## Step 4: Back to Camunda Modeler
-Back in Camunda a Service Task "LoginData" was added in the process. There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to the Integromat process.
+Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "LoginData". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to the Integromat process.
 
 1. url
 **add picture url information**
