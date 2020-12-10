@@ -15,12 +15,14 @@ Before starting with the API and the Integration of Camunda and Integromat, we d
 2. In the MedicineList, [Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing), we take the profile list [Profile]() look up the pharmacy, City, ZIP-Code, and availability in the [Availability_Medicine](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing). The *outcome* will be the response the user will receive, it is concatenated as followed 
 * if Availability = **No**, then it shows "***Medication** is not available at **Pharmacy Name**.*"
 * if Availability = **Yes**, then it shows "***Pharmacy Name** is your closest pharmacy in **City, ZIP-Code**. **Medication** is not available at **Pharmacy Name**.*"
+
 Below, both examples are shown in the screenshot.
+
 ![GoogleSheet_Availability4User](https://user-images.githubusercontent.com/73234383/101771180-d200f080-3ae9-11eb-8159-1e91d2b3fb37.png)
 
 ## Step 2: Integromat
 
-As described in the previous processes, we also started the Integromat scenario by creating a webhook module, a **customer webhook**, with the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` (which we are quickly checking in Postman in Step 2). The URL allows us to connect the services and processes and automate them.
+As described in the previous processes, we also started the Integromat scenario by creating an API with the module **custom webhook**. With the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` we can read the data from the Google Sheet. (which we are quickly checking in Postman in Step 2). The URL allows us to connect the services and processes and automate them.
 
 ![Integromat_CustomerWebhook](https://user-images.githubusercontent.com/73234383/101754437-0669b200-3ad4-11eb-9132-5527724352ae.png)
 
@@ -30,4 +32,8 @@ Now, as we have the updated key, we can search in the Google Sheet, where we set
 
 ![Overview_GetMedicationProcess](https://user-images.githubusercontent.com/73234383/101751466-96a5f800-3ad0-11eb-9001-3ab1e327709d.png)
 
- 
+
+## Step 3: Postman
+
+
+## Step 4: Integrate API in Camunda Modeler
