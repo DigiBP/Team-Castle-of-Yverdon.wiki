@@ -22,15 +22,27 @@ Below, both examples are shown in the screenshot.
 
 ## Step 2: Integromat
 
-As described in the previous processes, we also started the Integromat scenario by creating an API with the module **custom webhook**. With the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` we can read the data from the Google Sheet. (which we are quickly checking in Postman in Step 2). The URL allows us to connect the services and processes and automate them.
+![0 Integromat_GetMedicationProcess_Overview](https://user-images.githubusercontent.com/73234383/101773813-936d3500-3aed-11eb-9546-0f71a166ea7b.png)
 
-![Integromat_CustomerWebhook](https://user-images.githubusercontent.com/73234383/101754437-0669b200-3ad4-11eb-9132-5527724352ae.png)
+* As described in the previous processes, we also started the Integromat scenario by creating an API with the module **custom webhook**. With the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` we can read the data from the Google Sheet. (which we are quickly checking in Postman in Step 2). The URL allows us to connect the services and processes and automate them: 
+![1_Integromat_GetMedicationProcess_GS_CustomWebhook](https://user-images.githubusercontent.com/73234383/101773817-949e6200-3aed-11eb-91db-422db315a804.png)
 
-The second module is the **Google Sheets - Get a Cell**. In this module, we *get* the cell, in which the freshly updated key from the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)) is stored in. Each new medication is stored with the user in the profile list in the cell A1 in the Google Sheet's spreadsheet [MedicineList](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=699696812).
+* The second module is the **Google Sheets - Get a Cell**. In this module, we **get** the cell's value, which has been freshly updated in the [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). This means with that each newly added medication creates a unique key, which (1) is stored in the user's profile list and (2) the cell A1 is updated always holds the newest key in the [Google Sheet](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=699696812):
+![2 Integromat_GetMedicationProcess_GS_GetaCell](https://user-images.githubusercontent.com/73234383/101774939-0f1bb180-3aef-11eb-9ce4-287bf9aa61cb.png)
 
-Now, as we have the updated key, we can search in the Google Sheet, where we set up the medication's availability.  
+* Now, as the key holds the connection to the newest added medication, we will search the row by using this key in the [Availability4User]() spreadsheet: We set the filter to **City, ZIP-Code exists** and **key** (which we copied from the profile list) **is equal to the key** (from Google Sheets - Get a Cell).
+![3_Integromat_GetMedicationProcess_SearchRows](https://user-images.githubusercontent.com/73234383/101773821-95cf8f00-3aed-11eb-90a0-e8e5731e0459.png)
 
-![Overview_GetMedicationProcess](https://user-images.githubusercontent.com/73234383/101751466-96a5f800-3ad0-11eb-9001-3ab1e327709d.png)
+* So far, we were able to retrieve the key and use it to search the appropriate row. As we now know the row number, we can refer to the outcome (column F) in this row and aggregate its text.  
+![4_Integromat_GetMedicationProcess_TextAggregator](https://user-images.githubusercontent.com/73234383/101773824-96682580-3aed-11eb-919a-f7d8e75ab10a.png)
+
+* The **webhook response** is necessary, as we want to send the outcome as output to the user. Therefore, we set the body (see below), in which it **4.text** refers to the aggregated text, e.g. *NeoCitran is not available at Amavita Apotheke Gundeli.*
+```
+{
+"medicationList":"{{4.text}}"
+}
+```
+![5_Integromat_GetMedicationProcess_WebHookResponse](https://user-images.githubusercontent.com/73234383/101773826-96682580-3aed-11eb-99fc-6e7c54946487.png)
 
 
 ## Step 3: Postman
