@@ -6,6 +6,7 @@ To start digitalizing the process we wanted to integrate a Service in the Login 
 ![LoginCamundaModel](https://user-images.githubusercontent.com/62790943/101613043-98f24e80-3a0b-11eb-800e-83116cf910a7.png)
 
 To start the process a boolean was used to determine if the person accessing the process is an existing user or if a new account has to be created. This was achieved by using the following expression after the gateway.
+@jale 
 
 ![LoginBoolean](https://user-images.githubusercontent.com/62790943/101613297-e373cb00-3a0b-11eb-8f11-d822411c909c.png)
 
