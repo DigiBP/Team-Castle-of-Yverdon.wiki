@@ -30,19 +30,20 @@ As a first step for the Service Integration using Integromat a Google Sheet with
 
 After the Google Sheet has been set up a new Scenario in Integromat was built. See the overview and a more detailed description of each tool below.
 
-![IntegromatLogin](https://user-images.githubusercontent.com/62790943/101751768-f3091780-3ad0-11eb-8390-8110347d73bc.png)
+![IntegromatLogin](https://user-images.githubusercontent.com/62790943/101756368-3c0f9a80-3ad6-11eb-934f-57e9a841af6f.png)
 
 For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name "login-myMedication". This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row". All the required fields were filled out as per the screenshot below.
+![IntegromatLoginWebhook1](https://user-images.githubusercontent.com/62790943/101756428-4c277a00-3ad6-11eb-8e2c-f0a05ae33fa0.png)
 
-![IntegromatLoginGoogle](https://user-images.githubusercontent.com/62790943/101752014-467b6580-3ad1-11eb-8a0e-f0f3f0ed1c60.png)
+![IntegromatLoginGoogle](https://user-images.githubusercontent.com/62790943/101756486-5b0e2c80-3ad6-11eb-803c-c8493faebbf6.png)
 
 As a third module the "Text Aggregator" was used to put all the information in one file.
 
-![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101752056-54c98180-3ad1-11eb-956e-16e283d659a0.png)
+![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101756544-6a8d7580-3ad6-11eb-8f7b-9e12c998f456.png)
 
 To end the process the module "Webhook response" was used.
 
-![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101752105-5f841680-3ad1-11eb-81ed-b70e13019041.png)
+![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101756620-7c6f1880-3ad6-11eb-9d70-1f66a3743171.png)
 
 ## Step 3: Postman
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
