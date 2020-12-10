@@ -13,6 +13,8 @@
 
  [Add Medication Process: Service Integration](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
 
+ [Get Medication Process: Service Integration](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Medication-Process)
+
  [myMedication: Building a Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
 ### Future Implementations
