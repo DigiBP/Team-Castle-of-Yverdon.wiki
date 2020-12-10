@@ -11,7 +11,7 @@
 
  [Login Process: Service Integration](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process)
 
- [Add Medication Process: Service Integration](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)
+ [Add Medication Process: Service Integration](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process:-Service-Integromat)
 
  [myMedication: Building a Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
