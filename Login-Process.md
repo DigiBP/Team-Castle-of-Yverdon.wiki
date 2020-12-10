@@ -22,10 +22,12 @@ Forms implemented in "create account":
 
 ![LoginForms](https://user-images.githubusercontent.com/62790943/101613421-08683e00-3a0c-11eb-941e-169118a55238.png)
 
-## Step 2: Integromat and Google Sheet
+## Step 2: Service Integration with Integromat using a Google Sheet
 
 As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
-**Maybe show headers of google sheet**
+![GoogleSheetProfileListHeaders](https://user-images.githubusercontent.com/62790943/101751049-1a131980-3ad0-11eb-9a67-4d7434911228.png)
+
+After the Google Sheet has been set up a new Scenario in Integromat was built. See the overview and a more detailed description of each tool below.
 
 **Add picture of whole integromat login process**
 
