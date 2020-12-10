@@ -3,8 +3,6 @@
 ## Step 1: Camunda Modeler
 To start digitalizing the process we wanted to integrate a Service in the Login Process of the Digital Pharmacy. See below the Login Process in Camunda:
 
-![fullmodel](https://user-images.githubusercontent.com/62790943/101736101-29d83100-3ac3-11eb-90b6-9bcaea3b5b11.png)
-
 ![LoginCamundaModel](https://user-images.githubusercontent.com/62790943/101613043-98f24e80-3a0b-11eb-800e-83116cf910a7.png)
 
 To start the process a boolean was used to determine if the person accessing the process is an existing user or if a new account has to be created. This was achieved by using the following expression after the gateway.
