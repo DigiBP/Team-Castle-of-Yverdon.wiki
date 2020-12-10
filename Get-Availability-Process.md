@@ -1,12 +1,12 @@
-# Get Medication Process: Service Integration
+# Get Availability Process: Service Integration
 
-The **Get Medication Process** sends the typed medication back to the customer after it was stored on the Google Sheet (see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below it is described, how this service was integrated using Integromat, Postman, and Camunda Modeler.
+The **Get Availability Process** sends the availability of the typed medication back to the customer (after it was stored on the Google Sheet, see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below it is described, how this service was integrated using Integromat, Postman, and Camunda Modeler.
 
 ![FullProcess-GetMedicationProcess](https://user-images.githubusercontent.com/73234383/101750791-c99bbc00-3acf-11eb-9406-6e6d3a89311c.png)
 
 ## Step 1: Data Structure for the Availability of Medications
 
-Before starting with the API and the Integration of Camunda and Integromat, we define the structure of the data we will use as the outcome of the process, the availability:
+Before starting with creating the API and the Integration of Camunda and Integromat, we defined the structure of the data we will use as the outcome of this process, the **availability**:
 
 1. We created an overview of medications, pharmacies, the user's ZIP-Code and City *4053, Basel*, and the availability (see spreadsheet MedicineList, [Availability_Medicine](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing)). 
 
@@ -22,9 +22,7 @@ Below, both examples are shown in the screenshot.
 
 ## Step 2: Integromat
 
-The implementation of an Integromat scenario was built with five services. In comparison to the Pizza Service, here we added an additional service that reads a specific value (key) and then similar to VLOOKUP it searches in another service the appropriate row. The scenario is closed again with a webhook response, as we work with the GET method in the *Get Medication Process*.
-
-`Rename Get Medication Process to something like "Get Availability Process" --> refers to Ramya's comment Thu-morning`
+The implementation of an Integromat scenario was built with five services. In comparison to the Pizza Service, we added an additional service that reads a specific value (key) and then, similar to VLOOKUP, it searches in a next service the appropriate row. The scenario is closed again with a webhook response, as we work with the GET method in the *Get Availability Process*.
 
 ![0 Integromat_GetMedicationProcess_Overview](https://user-images.githubusercontent.com/73234383/101773813-936d3500-3aed-11eb-9546-0f71a166ea7b.png)
 
@@ -40,7 +38,7 @@ The implementation of an Integromat scenario was built with five services. In co
 * So far, we were able to retrieve the key and use it to search the appropriate row. With the row number, we can refer to the outcome (column F) in this row and aggregate its text.  
 ![4_Integromat_GetMedicationProcess_TextAggregator](https://user-images.githubusercontent.com/73234383/101773824-96682580-3aed-11eb-919a-f7d8e75ab10a.png)
 
-* The **webhook response** is necessary, as we want to send the outcome as output to the user. Therefore, we set the body (see below), in which it **4.text** refers to the aggregated text, e.g. *NeoCitran is not available at Amavita Apotheke Gundeli.*
+* The **webhook response** is necessary, as we want to send the outcome as output to the user. Therefore, we set the body (see below), in which it **4.text** refers to the aggregated text, e.g. *NeoCitran is not available at Amavita Apotheke Gundeli.*.
 ```
 {
 "medicationList":"{{4.text}}"
@@ -48,8 +46,23 @@ The implementation of an Integromat scenario was built with five services. In co
 ```
 ![5_Integromat_GetMedicationProcess_WebHookResponse](https://user-images.githubusercontent.com/73234383/101773826-96682580-3aed-11eb-99fc-6e7c54946487.png)
 
-
 ## Step 3: Postman
 
+Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` and whether it will send the response successfully. Luckily, in our case, it worked and it sends the response: *NeoCitran is not available at Amavita Apotheke Gundeli.*.
+```
+{
+"medicationList":"NeoCitran is not available at Amavita Apotheke Gundeli"
+}
+```
+![Postman_Get_Response(1)](https://user-images.githubusercontent.com/73234383/101781513-32972a00-3af8-11eb-8e1d-46ce7ec88079.png)
 
 ## Step 4: Integrate API in Camunda Modeler
+
+Having successfully created an API connected to a data structure on Google Sheets, which both seems to be running, and having a HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**.
+![Postman_Get_Response(1)](https://user-images.githubusercontent.com/73234383/101781513-32972a00-3af8-11eb-8e1d-46ce7ec88079.png)
+
+# Resources of Get Availability Process
+
+## Integromat Blueprints
+
+## Camunda BPMN Model
