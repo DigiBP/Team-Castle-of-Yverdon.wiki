@@ -59,8 +59,12 @@ Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr
 ## Step 4: Integrate API in Camunda Modeler
 
 Having successfully created an API connected to a data structure on Google Sheets, which both seems to be running, and having a HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the Teams instantiation:
+
 * Deployment endpoint: `https://castle-of-yverdon.herokuapp.com/rest/deployment/create`
+
 ![Camunda_ShowAvailability-URL](https://user-images.githubusercontent.com/73234383/101783267-578c9c80-3afa-11eb-83de-5e934aa2284a.png)
+
+
 
 
 # Resources of Get Availability Process
