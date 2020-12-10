@@ -6,8 +6,8 @@ The **Get Availability Process** sends the availability of the typed medication 
 
 **Content**:
 * [Step 1: Data Structure for the Availability of Medications](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-1-data-structure-for-the-availability-of-medications)
-* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-2-integromat)
-* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-3-postman)
+* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-2-create-api-in-integromat)
+* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-3-test-scenario-on-postman)
 * [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#step-4-integrate-api-in-camunda-modeler)
 * [Resources of Get Availability Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#resources-of-get-availability-process)
 
