@@ -78,3 +78,5 @@ Having successfully created an API connected to a data structure on Google Sheet
 
 * Integromat Blueprint: Get Availability
 * Camunda BPMN Model:  
+
+[Go up again](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process#get-availability-process-service-integration)
