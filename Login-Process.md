@@ -47,7 +47,7 @@ For the Integromat process a "Custom Webhook" Module was used to start. We added
 
 As a third module the "Text Aggregator" was used to put all the information in one file.
 
-![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101756544-6a8d7580-3ad6-11eb-8f7b-9e12c998f456.png)
+![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101980681-6cd30980-3c67-11eb-9eb3-3fe8f2e84ecd.png)
 
 To end the process the module "Webhook response" was used which determines how the output is displayed.
 
