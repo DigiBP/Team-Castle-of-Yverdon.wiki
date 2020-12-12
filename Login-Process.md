@@ -41,7 +41,7 @@ As soon as the Google Sheet is ready the next step is to start a new scenario in
 ![IntegromatLogin](https://user-images.githubusercontent.com/62790943/101756368-3c0f9a80-3ad6-11eb-934f-57e9a841af6f.png)
 
 For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name "login-myMedication". This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row" in order to extend the Google Sheet by a row every time a new user registers. All the required fields were filled out as per the screenshot below.
-![IntegromatLoginWebhook1](https://user-images.githubusercontent.com/62790943/101756428-4c277a00-3ad6-11eb-8e2c-f0a05ae33fa0.png)
+![IntegromatLoginWebhook1](https://user-images.githubusercontent.com/62790943/101980631-106fea00-3c67-11eb-945d-32cc369da273.png)
 
 ![IntegromatLoginGoogle](https://user-images.githubusercontent.com/62790943/101756486-5b0e2c80-3ad6-11eb-803c-c8493faebbf6.png)
 
