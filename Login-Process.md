@@ -11,7 +11,7 @@ The Login Process is the first step in digitalizing the to-be Model we defined. 
 ## Step 1: Camunda Modeler
 As a first step the process has to be implemented in the Camunda Modeler. The process we describe here is marked in the model below.
 
-![LoginCamundaModel](https://user-images.githubusercontent.com/62790943/101613043-98f24e80-3a0b-11eb-800e-83116cf910a7.png)
+![LoginCamundaModel](https://user-images.githubusercontent.com/62790943/101980599-ca1a8b00-3c66-11eb-9063-8c9bfca8adf3.png)
 
 To start the process a boolean variable was used to determine if the person accessing the process is an existing user or if a new account has to be created. This was achieved by using the following expression after the gateway.
 
