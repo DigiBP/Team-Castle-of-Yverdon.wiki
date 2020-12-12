@@ -51,7 +51,7 @@ As a third module the "Text Aggregator" was used to put all the information in o
 
 To end the process the module "Webhook response" was used which determines how the output is displayed.
 
-![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101756620-7c6f1880-3ad6-11eb-9d70-1f66a3743171.png)
+![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101980703-90964f80-3c67-11eb-9f80-8d8dcdf62385.png)
 
 ## Step 3: Test the scenario in Postman
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
