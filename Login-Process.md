@@ -1,6 +1,5 @@
 # Login Process: Service Integration
-
-To start the digitalization process for the Pharmacy the login process in t
+The Login Process is the first step in digitalizing the to-be Model we defined. In the following steps a detailed description is given on how the process has been integrated using Integromat, Postman, and Camunda Modeler.
 
 ### Content:
 
