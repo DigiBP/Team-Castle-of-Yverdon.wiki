@@ -1,11 +1,15 @@
 # Login Process: Service Integration
 The Login Process is the first step in digitalizing the to-be Model we defined. In the following steps a detailed description is given on how the process has been integrated using Integromat, Postman, and Camunda Modeler.
 
-### Content:
-
+**Content**:
+* [Step 1: Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/_edit#step-1-camunda-modeler)
+* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/_edit#step-2-create-api-in-integromat)
+* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/_edit#step-3-test-the-scenario-in-postman)
+* [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/_edit#step-4-integrate-api-in-camunda-modeler)
+* [Resources Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/_edit#resources-login-process)
 
 ## Step 1: Camunda Modeler
-To start digitalizing the process we wanted to integrate a Service in the Login Process of the Digital Pharmacy. See below the Login Process in Camunda:
+As a first step the process has to be implemented in the Camunda Modeler. The process we describe here is marked in the model below.
 
 ![LoginCamundaModel](https://user-images.githubusercontent.com/62790943/101613043-98f24e80-3a0b-11eb-800e-83116cf910a7.png)
 
@@ -13,7 +17,7 @@ To start the process a boolean variable was used to determine if the person acce
 
 ![LoginBoolean](https://user-images.githubusercontent.com/62790943/101613297-e373cb00-3a0b-11eb-8f11-d822411c909c.png)
 
-When choosing the option "No" a new account will be created. We used the Service Integration to build a database with all the client data in a Google Sheet. In the User Task "create account" we added a list of forms to get the necessary information from the customer.
+When choosing the option "No" a new account will be created. In the following User Task "create account" we added a list of forms to get the necessary information from the customer.
 
 Forms implemented in "create account":
 * firstname
@@ -26,17 +30,17 @@ Forms implemented in "create account":
 
 ![LoginForms](https://user-images.githubusercontent.com/62790943/101613421-08683e00-3a0c-11eb-941e-169118a55238.png)
 
-## Step 2: Service Integration with Integromat using a Google Sheet
+## Step 2: Create API in Integromat
 
-As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was made. 
+As a first step for the Service Integration using Integromat a Google Sheet with the same variables as the form in Camunda was built. 
 
 ![GoogleSheetProfileListHeaders](https://user-images.githubusercontent.com/62790943/101752964-63fcff00-3ad2-11eb-980f-fd97bbf7a130.png)
 
-After the Google Sheet has been set up a new Scenario in Integromat was built. See the overview and a more detailed description of each tool below.
+As soon as the Google Sheet is ready the next step is to start a new scenario in Integromat. In the following description each tool used is described and explained how it's beneficial to the process.
 
 ![IntegromatLogin](https://user-images.githubusercontent.com/62790943/101756368-3c0f9a80-3ad6-11eb-934f-57e9a841af6f.png)
 
-For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name "login-myMedication". This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row". All the required fields were filled out as per the screenshot below.
+For the Integromat process a "Custom Webhook" Module was used to start. We added a new Webhook name "login-myMedication". This module was then connected to the Google Sheet which we already prepared in the step above. The module used was "Add row" in order to extend the Google Sheet by a row every time a new user registers. All the required fields were filled out as per the screenshot below.
 ![IntegromatLoginWebhook1](https://user-images.githubusercontent.com/62790943/101756428-4c277a00-3ad6-11eb-8e2c-f0a05ae33fa0.png)
 
 ![IntegromatLoginGoogle](https://user-images.githubusercontent.com/62790943/101756486-5b0e2c80-3ad6-11eb-803c-c8493faebbf6.png)
@@ -45,11 +49,11 @@ As a third module the "Text Aggregator" was used to put all the information in o
 
 ![IntegromatLoginTool](https://user-images.githubusercontent.com/62790943/101756544-6a8d7580-3ad6-11eb-8f7b-9e12c998f456.png)
 
-To end the process the module "Webhook response" was used.
+To end the process the module "Webhook response" was used which determines how the output is displayed.
 
 ![IntegromatWebhookResponseLogin](https://user-images.githubusercontent.com/62790943/101756620-7c6f1880-3ad6-11eb-9d70-1f66a3743171.png)
 
-## Step 3: Postman
+## Step 3: Test the scenario in Postman
 To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added. 
 
 ![PostmanPostLogin1](https://user-images.githubusercontent.com/62790943/101613561-3057a180-3a0c-11eb-9a51-e0fa6486398d.png)
@@ -58,8 +62,8 @@ In the tab "Body" the relevant code was implemented to see if the variables are 
 
 **add response login request postman inkl. body**
 
-## Step 4: Back to Camunda Modeler
-Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "LoginData". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to the Integromat process.
+## Step 4: Integrate API in Camunda Modeler
+Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "LoginData". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
 
 1. url
 **add picture url information**
@@ -75,3 +79,6 @@ For the Script the following Code was used:
 
 The whole process was then deployed to the Herokuapp and tested and works as planned. From this we went on the digitalize the process further.
 
+## Resources Login Process
+Integromat Blueprint Login Process
+Postman Login Process
