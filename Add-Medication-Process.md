@@ -41,7 +41,7 @@ To finish the scenario the tool "Webhook response" is used in Integromat. The re
 ### Step 3: Test Scenario on Postman
 
 For this process also a POST request was used in Postman. The url generated in the Integromat is added in the POST request and the following standard Headers are added.
-
+<img src="https://user-images.githubusercontent.com/62790943/102012395-4934bf80-3d4a-11eb-8231-dd6ebec14e62.png" width="1000" />
 
 
 **Screenshot Postman Add MEdication HEader**
