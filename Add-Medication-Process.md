@@ -18,13 +18,9 @@ To start the process we have to add a new user task which is displayed below whi
 <img src="https://user-images.githubusercontent.com/62790943/102010998-e3443a00-3d41-11eb-83a3-bdfaa85c0182.png" width="600" />
 
 ## Step 2: Create API in Integromat 
-To start off the Service Integration we set up a new scenario in Integromat. To start the scenario off the Custom webhook tool was used and a new  
-
-Again we started by using the "Custom webhook" tool where a new webhook name was added.
+To start off the Service Integration we set up a new scenario in Integromat. To start the scenario off the Custom webhook tool was used with a new webhook "mymedication". 
 
 <img src="https://user-images.githubusercontent.com/62790943/102011081-4cc44880-3d42-11eb-92b1-735835569dc8.png" width="500" />
-
-
 
 When we first implemented the process the second tool "Set variable" was not used but it is needed due to a problem which arised later in the process. This issue will be discussed further down in the explanation. For now let's look at the properties of the Tool module. The Tool generated a random number with no decimal places and is then saved as the variable "key".
 
