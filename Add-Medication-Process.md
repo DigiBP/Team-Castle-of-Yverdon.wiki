@@ -2,6 +2,8 @@
 
 After successfully testing the Login Process the next step is to implement the "Add Medication" process. Within this part the client can enter the medication needed and it will be linked to the client in a database. The database we chose was to built a Google Sheet to store the information.
 
+![addmedprocess](https://user-images.githubusercontent.com/62790943/102010682-ed653900-3d3f-11eb-8c72-c2b8f9ca9485.png)
+
 **Content**:
 * [Step 1: Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-1-camunda-modeler)
 * [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-2-create-api-in-integromat)
@@ -11,9 +13,9 @@ After successfully testing the Login Process the next step is to implement the "
 
 
 ## Step 1: Camunda Modeler
-To start the process we have to add a new user task which is displayed below which is called "Type name of medication". In this step the user enters the requested medication. Therefore a form with the ID "name" was set up in Camunda.
+To start the process we have to add a new user task which is displayed below which is called "Type name of medication". In this step the user enters the requested medication. Therefore a form with the ID "name" was set up in Camunda. To complete this part of the process another Service task was inserted in the bpmn model. The setup of this task will be explained in step 4.
 
-![AddMedProcess](https://user-images.githubusercontent.com/62790943/102010575-2f41af80-3d3f-11eb-96dc-3fd86499d6e0.png)
+
 
 
 ## Step 2: Create API in Integromat 
