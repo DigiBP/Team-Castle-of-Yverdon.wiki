@@ -28,13 +28,12 @@ The second tool used is "Set variable". The Tool generates a random number with 
 
 The next tool we used is the Google Sheets "Add a row", which was connected to the sheet "Profile" in the spreadsheet "MedicineList". The sheet is used to connect the newly added medicine to the variable "key" which was created in the tool before.
 
-<img src="" width="500" />
+<img src="https://user-images.githubusercontent.com/62790943/102012104-bd6e6380-3d48-11eb-83ea-2ba2e474d49b.png" width="500" />
 
-**Show headers of google sheet maybe and properties of google sheet tool**
+Continuing the scenario a Google Sheet "Update a Cell" was used. The tool is connected to e new sheet called "Key". This sheet is used to update the key variable after every new entry of medicine. 
 
-The fourth tool added was also a google sheet with the function "Update a Cell".
 
-**Show properties of 2nd google sheet tool**
+
 
 To end the Integromat process the tool "Webhook response" is used to also define the Output which should be displayed after the process is run.
 
