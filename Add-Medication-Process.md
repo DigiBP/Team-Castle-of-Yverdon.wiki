@@ -32,12 +32,11 @@ The next tool we used is the Google Sheets "Add a row", which was connected to t
 
 Continuing the scenario a Google Sheet "Update a Cell" was used. The tool is connected to e new sheet called "Key". This sheet is used to update the key variable after every new entry of medicine. 
 
+<img src="https://user-images.githubusercontent.com/62790943/102012202-4c7b7b80-3d49-11eb-96fc-d855b4570498.png" width="500" />
 
+To finish the scenario the tool "Webhook response" is used in Integromat. The response should then show the newly added medication by the user. 
 
-
-To end the Integromat process the tool "Webhook response" is used to also define the Output which should be displayed after the process is run.
-
-**show properties of webhook response**
+<img src="" width="500" />
 
 ### Step 3: Test Scenario on Postman
 
