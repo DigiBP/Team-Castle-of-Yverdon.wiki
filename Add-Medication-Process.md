@@ -11,15 +11,10 @@ After successfully testing the Login Process the next step is to implement the "
 
 
 ## Step 1: Camunda Modeler
-The process which
+To start the process we have to add a new user task which is displayed below which is called "Type name of medication". In this step the user enters the requested medication. Therefore a form with the ID "name" was set up in Camunda.
 
+![AddMedProcess](https://user-images.githubusercontent.com/62790943/102010575-2f41af80-3d3f-11eb-96dc-3fd86499d6e0.png)
 
-
-After finishing the last segment where the Login Process was implemented the new Service Integration regarding the Medication List is added. After this implementation the Google Sheet should also contain _a list of medication for the client._
-
-![FullModel Camunda](https://user-images.githubusercontent.com/62790943/101618445-48caba80-3a12-11eb-9716-25a0417cfd5f.png)
-
-Within the user task "Type name of medication" a new form field was added where the customer can insert the requested medication. 
 
 ## Step 2: Create API in Integromat 
 
