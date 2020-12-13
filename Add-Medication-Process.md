@@ -24,8 +24,7 @@ To start off the Service Integration we set up a new scenario in Integromat. To 
 
 When we first implemented the process the second tool "Set variable" was not used but it is needed due to a problem which arised later in the process. This issue will be discussed further down in the explanation. For now let's look at the properties of the Tool module. The Tool generated a random number with no decimal places and is then saved as the variable "key".
 
-**Show variable tool properties**
-
+<img src="https://user-images.githubusercontent.com/62790943/102011832-20f79180-3d47-11eb-826d-02e5e7f4bf62.png" width="500" />
 
 As a third tool we added a Google Sheet with the function "Add a row". 
 
