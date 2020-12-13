@@ -1,16 +1,27 @@
-# Add Medication Process: Service Integromat
+# Add Medication Process: Service Integration
 
-## Step 1: Implement additional process in Camunda
+After successfully testing the Login Process the next step is to implement the "Add Medication" process. Within this part the client can enter the medication needed and it will be linked to the client in a database. The database we chose was to built a Google Sheet to store the information.
+
+**Content**:
+* [Step 1: Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-1-camunda-modeler)
+* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-2-create-api-in-integromat)
+* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-3-test-scenario-on-postman)
+* [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-4-integrate-api-in-camunda-modeler)
+* [Resources Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#resources-add-medication-process)
+
+
+## Step 1: Camunda Modeler
+The process which
+
+
 
 After finishing the last segment where the Login Process was implemented the new Service Integration regarding the Medication List is added. After this implementation the Google Sheet should also contain _a list of medication for the client._
 
 ![FullModel Camunda](https://user-images.githubusercontent.com/62790943/101618445-48caba80-3a12-11eb-9716-25a0417cfd5f.png)
 
-## Step 2: Add properties in Camunda
-
 Within the user task "Type name of medication" a new form field was added where the customer can insert the requested medication. 
 
-## Step 3: Integromat 
+## Step 2: Create API in Integromat 
 
 Again we started by using the "Custom webhook" tool where a new webhook name was added.
 
@@ -33,7 +44,7 @@ To end the Integromat process the tool "Webhook response" is used to also define
 
 **show properties of webhook response**
 
-### Step 3: Postman
+### Step 3: Test Scenario on Postman
 
 For this process also a POST request was used in Postman. The url generated in the Integromat is added in the POST request and the following standard Headers are added.
 
@@ -47,8 +58,9 @@ After the request was sent we received the following message which shows that th
 
 ** Show postman screenshot result add medication**
 
-### Step 4: Camunda Implementation
+### Step 4: Integrate API in Camunda Modeler
 
+### Resources Add Medication Process
 
 
 
