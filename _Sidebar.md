@@ -1,5 +1,5 @@
 ## Welcome
-### [Introduction to myMedication](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki#introduction-to-mymedication)
+### [Introduction to myMedication](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki)
 
 ### Models
 
