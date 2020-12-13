@@ -39,22 +39,23 @@ To finish the scenario the tool "Webhook response" is used in Integromat. The re
 <img src="https://user-images.githubusercontent.com/62790943/102012284-cc094a80-3d49-11eb-8622-befb7ab9c334.png" width="500" />
 
 ### Step 3: Test Scenario on Postman
+To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added.
 
-For this process also a POST request was used in Postman. The url generated in the Integromat is added in the POST request and the following standard Headers are added.
 <img src="https://user-images.githubusercontent.com/62790943/102012395-4934bf80-3d4a-11eb-8231-dd6ebec14e62.png" width="1000" />
 
-
-**Screenshot Postman Add MEdication HEader**
+In the tab "Body" the relevant code was implemented to see if the variables are connected. When sending the request we received the following output and could start implementing the process into Camunda.
 
 In the tab "Body" the the code below was entered. This concludes the implementation in Postman and only leaves the task to send the request. 
 
-{"drugs":"Ibuprofen"}
+``{"drugs":"Ibuprofen"}``
 
 After the request was sent we received the following message which shows that the request worked.
 
 ** Show postman screenshot result add medication**
 
 ### Step 4: Integrate API in Camunda Modeler
+
+
 
 ### Resources Add Medication Process
 
