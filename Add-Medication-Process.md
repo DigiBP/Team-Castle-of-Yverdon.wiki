@@ -22,11 +22,13 @@ To start off the Service Integration we set up a new scenario in Integromat. To 
 
 <img src="https://user-images.githubusercontent.com/62790943/102011081-4cc44880-3d42-11eb-92b1-735835569dc8.png" width="500" />
 
-When we first implemented the process the second tool "Set variable" was not used but it is needed due to a problem which arised later in the process. This issue will be discussed further down in the explanation. For now let's look at the properties of the Tool module. The Tool generated a random number with no decimal places and is then saved as the variable "key".
+The second tool used is "Set variable". The Tool generates a random number with no decimal places and is then saved as the variable "key". So with each newly added medication a unique key is generated and linked together. 
 
 <img src="https://user-images.githubusercontent.com/62790943/102011832-20f79180-3d47-11eb-826d-02e5e7f4bf62.png" width="500" />
 
-As a third tool we added a Google Sheet with the function "Add a row". 
+The next tool we used is the Google Sheets "Add a row", which was connected to the sheet "Profile" in the spreadsheet "MedicineList". The sheet is used to connect the newly added medicine to the variable "key" which was created in the tool before.
+
+<img src="" width="500" />
 
 **Show headers of google sheet maybe and properties of google sheet tool**
 
