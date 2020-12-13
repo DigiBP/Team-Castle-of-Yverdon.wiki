@@ -67,17 +67,25 @@ In the tab "Body" the relevant code was implemented to see if the variables are 
 ## Step 4: Integrate API in Camunda Modeler
 Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "LoginData". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
 
-1. url
-**add picture url information**
-2. payload
-**add picture information** 
-For the Script the following Code was used:
+* url. For the Script the following Code was used:
+
 `out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
 });`
-3. headers
-**add picture**
-4. method
-**add picture**
+
+<img src="https://user-images.githubusercontent.com/62790943/102012707-433fde00-3d4c-11eb-9038-e4abeb2250fd.png" width="250" />
+
+* payload
+
+<img src="https://user-images.githubusercontent.com/62790943/102012712-50f56380-3d4c-11eb-997c-d78b8be3e49a.png" width="250" />
+
+* headers
+
+<img src="https://user-images.githubusercontent.com/62790943/102012718-5a7ecb80-3d4c-11eb-97e0-f49211bcfd2e.png" width="250" />
+
+* method
+
+<img src="https://user-images.githubusercontent.com/62790943/102012724-64a0ca00-3d4c-11eb-8032-ccc9d4b194b8.png" width="250" />
+
 
 The whole process was then deployed to the Herokuapp and tested and works as planned. From this we went on the digitalize the process further.
 
