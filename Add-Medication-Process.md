@@ -36,11 +36,13 @@ Continuing the scenario a Google Sheet "Update a Cell" was used. The tool is con
 
 To finish the scenario the tool "Webhook response" is used in Integromat. The response should then show the newly added medication by the user. 
 
-<img src="" width="500" />
+<img src="https://user-images.githubusercontent.com/62790943/102012284-cc094a80-3d49-11eb-8622-befb7ab9c334.png" width="500" />
 
 ### Step 3: Test Scenario on Postman
 
 For this process also a POST request was used in Postman. The url generated in the Integromat is added in the POST request and the following standard Headers are added.
+
+
 
 **Screenshot Postman Add MEdication HEader**
 
