@@ -56,16 +56,21 @@ After the request was sent we received the following message which shows that th
 ### Step 4: Integrate API in Camunda Modeler
 Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "Ad medication to profile". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
 
-* method add picture
-* headers add picture
-* url add picture url information
-* payload add picture information For the Script the following Code was used: ``out = JSON.stringify({"name":name});``
+* method
+<img src="https://user-images.githubusercontent.com/62790943/102012531-4c7c7b00-3d4b-11eb-8e43-17c6f78db3ae.png" width="250" />
 
+* headers
+<img src="https://user-images.githubusercontent.com/62790943/102012538-5e5e1e00-3d4b-11eb-845e-fe01c9f31f28.png" width="250" />
+
+* url 
+<img src="https://user-images.githubusercontent.com/62790943/102012547-6918b300-3d4b-11eb-8a41-634458b6c03c.png" width="250" />
+
+* payload. For the Script the following Code was used: ``out = JSON.stringify({"name":name});``
+<img src="https://user-images.githubusercontent.com/62790943/102012554-73d34800-3d4b-11eb-8954-a30bc8dd802a.png" width="250" />
 
 The whole process was then deployed to the Herokuapp and tested and works as planned. From this we went on the digitalize the process further.
 
 ### Resources Add Medication Process
-
 
 
 
