@@ -19,12 +19,4 @@
 
 ### [Future Implementations](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Future-Implementation)
 
-### Our Team
-
-Ramya Sukumaran
-
-Mituna Ragulan
-
-Linn Rommerskirchen
-
-Jale Vallone
+### [Our Team](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Our-Team)
