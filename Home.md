@@ -14,6 +14,6 @@ Imagine you have just been to the doctor and you can directly check out the near
  
     3.3 [Get Availability Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process) 
 
-    3.4 [Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
+    3.4 [Prototype - myMedication](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
 4. Future Implementations
