@@ -5,11 +5,11 @@ After successfully testing the Login Process the next step is to implement the "
 ![addmedprocess](https://user-images.githubusercontent.com/62790943/102010682-ed653900-3d3f-11eb-8c72-c2b8f9ca9485.png)
 
 **Content**:
-* [Step 1: Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-1-camunda-modeler)
-* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-2-create-api-in-integromat)
-* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-3-test-scenario-on-postman)
-* [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#step-4-integrate-api-in-camunda-modeler)
-* [Resources Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process/_edit#resources-add-medication-process)
+* [Step 1: Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process#step-1-camunda-modeler)
+* [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process#step-2-create-api-in-integromat)
+* [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process#step-3-test-scenario-on-postman)
+* [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process#step-4-integrate-api-in-camunda-modeler)
+
 
 
 ## Step 1: Camunda Modeler
