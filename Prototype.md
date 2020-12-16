@@ -3,7 +3,7 @@
 We decided to develop a prototype to illustrate the user experience of myMedication. In the following, the procedure of developing the prototype and description of the use of the prototype will provide a better understanding of myMedication.
 
 **Content**:
-* [Creating the prototype]()
+* [Creating the prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#creating-the-prototype)
 * [How it works](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#how-it-works)
   * [As a user](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#as-a-user)
   * [As a pharmacist](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#as-a-pharmacist)
