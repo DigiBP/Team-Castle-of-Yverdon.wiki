@@ -32,4 +32,4 @@ Once the medication and pharmacy have been selected, the medication can be colle
  
 Within the scope of this project, we focused on the login and search process and have developed a prototype that includes some elements of this "to-be"-process. 
 
-The login process is modelled as described above, whereas, we split the search process into "Add Medication" and "Get Availability" processes. The distinction and naming of these processes are made from the viewpoint of the workflow process.
+The login process is modelled as described above, whereas, we split the search process into "Add Medication" and "Get Availability" processes. The distinction and naming of these processes are made from the viewpoint of the workflow process. These processes might deviate from this to-be model.
