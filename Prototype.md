@@ -1,5 +1,16 @@
 # The myMedication Prototype
 
+We decided to develop a prototype to illustrate the user experience of myMedication. In the following, the procedure of developing the prototype and description of the use of the prototype will provide a better understanding of myMedication.
+
+**Content**:
+* [Creating the prototype]()
+* [How it works](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#how-it-works)
+  * [As a user](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#as-a-user)
+  * [As a pharmacist](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype#as-a-pharmacist)
+
+
+## Creating the prototype
+
 ### Figma - a UX Tool
 The prototype for myMedication was developed on Figma, a UX tool. Figma allows building wireframes and clickable prototypes for different media easily. 
 
