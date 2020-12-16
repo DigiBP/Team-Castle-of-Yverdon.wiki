@@ -12,7 +12,10 @@ The process that we developed could be improved by
 ## Scale the digital pharmacy
 
 * **Ecosystem & Platform economy**: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on Pryv, myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
+![Pryv](https://user-images.githubusercontent.com/73234383/102343607-0c133c00-3f9b-11eb-90e3-c7a4c17f56fc.png)
 
 * **Vaccination**: The vaccination process during crisis situations like the current Covid-19 pandemic could be managed easily by using our application. The appointment booking can be made online at convenient locations and the vaccination process for the patients can be completed entirely without flocking to the hospitals. 
 
-* **Telemedicine**: Telemedicine is useful in case the patient cannot directly visit the doctor. In virtual consultation, the patient can be diagnosed and can directly receive the prescription. Here, the already existing login credentials increase the efficiency of diagnosing and prescribing drugs for both patient and pharmacist. Another option is, that myMedication can be integrated into already existing Telemedicine applications, such as Medgate. 
+* **Telemedicine**: Telemedicine is useful in case the patient cannot directly visit the doctor. In virtual consultation, the patient can be diagnosed and can directly receive the prescription. Here, the already existing login credentials increase the efficiency of diagnosing and prescribing drugs for both patient and pharmacist. Another option is, that myMedication can be integrated into already existing Telemedicine applications, such as [Medgate](https://www.medgate.ch/de-ch/Default.aspx). 
+![medgate-app-EN](https://user-images.githubusercontent.com/73234383/102343100-6c55ae00-3f9a-11eb-9ec6-4625b7ed9c32.png)
+Medgate Application retrieved from [Medgate](https://www.medgate.ch/de-ch/Default.aspx)
