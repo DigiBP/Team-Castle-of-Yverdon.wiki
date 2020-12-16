@@ -9,7 +9,7 @@ The process that we developed could be improved by
 * AI-based chatbot for customer service 
 * Auto image-upload of the prescription done by the doctor or patient (user) 
 
-## Scale the digital pharmacy
+## Scale the Digital Pharmacy
 
 * **Ecosystem & Platform economy**: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on Pryv, myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
 
