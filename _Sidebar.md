@@ -5,7 +5,7 @@
 
  [As-is Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/As--is-Model)
 
- [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Process)
+ [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Model)
 
 ### Technical Implementation - What we did
 
