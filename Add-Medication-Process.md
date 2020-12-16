@@ -51,7 +51,7 @@ In the tab "Body" the the code below was entered. This concludes the implementat
 
 After the request was sent we received the following message which shows that the request worked.
 
-** Show postman screenshot result add medication**
+<img src="https://user-images.githubusercontent.com/73234383/102378449-1b5baf00-3fc6-11eb-8256-49727b763d42.png width="250" />
 
 ### Step 4: Integrate API in Camunda Modeler
 Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "Ad medication to profile". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
