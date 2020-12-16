@@ -16,7 +16,7 @@ In this project, the digitalization of the drug purchase process has been analys
  
     3.3 [Get Availability Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype) 
 
-    3.4 [Prototype - myMedication](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
+    3.4 [myMedication: Building a Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
 4. [Future Implementations](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Future-Implementation)
 
