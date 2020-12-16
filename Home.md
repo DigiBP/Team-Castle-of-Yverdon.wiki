@@ -20,4 +20,6 @@ In this project, the digitalization of the drug purchase process has been analys
 
 4. [Future Implementations](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Future-Implementation)
 
-5. [Our Team](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Our-Team)
+5. [Conclusion](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Conclusion)
+
+6. [Our Team](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Our-Team)
