@@ -7,5 +7,4 @@ We have a diverse background with different experiences which we put into this p
 
 **Ramya Sukumaran**
 
-**Jale Vallone**
-UBS
+**Jale Vallone** is a student in Medical Informatics and works part time as a Data Analyst at UBS Fund Management Switzerland. 
