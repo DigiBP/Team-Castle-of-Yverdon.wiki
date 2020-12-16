@@ -5,6 +5,7 @@ Based on the result of our project, we identified the following opportunities to
 ## Process Improvements
 
 The process that we developed could be improved by
+* Add data privacy policy to the login process and experience
 * Secured storage of customer data in a database  
 * AI-based chatbot for customer service 
 * Auto image-upload of the prescription done by the doctor or patient (user) 
