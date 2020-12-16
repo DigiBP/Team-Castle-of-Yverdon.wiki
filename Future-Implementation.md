@@ -10,8 +10,9 @@ The process that we developed could be improved by
 * Auto image-upload of the prescription done by the doctor or patient (user) 
 
 ## Scale the digital pharmacy
-* Vaccination: The vaccination process during crisis situations like the current Covid-19 pandemic could be managed easily by using our application. The appointment booking can be made online at convenient locations and the vaccination process for the patients can be completed entirely without flocking to the hospitals. 
 
-* Telemedicine: Telemedicine is useful in case the patient cannot directly visit the doctor. In virtual consultation, the patient can be diagnosed and can directly receive the prescription. Here, the already existing login credentials increase the efficiency of diagnosing and prescribing drugs for both patient and pharmacist. Another option is, that myMedication can be integrated into already existing Telemedicine applications, such as Medgate. 
+* **Ecosystem & Platform economy**: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on Pryv, myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
 
-* Ecosystem & Platform economy: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on Pryv, myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
+* **Vaccination**: The vaccination process during crisis situations like the current Covid-19 pandemic could be managed easily by using our application. The appointment booking can be made online at convenient locations and the vaccination process for the patients can be completed entirely without flocking to the hospitals. 
+
+* **Telemedicine**: Telemedicine is useful in case the patient cannot directly visit the doctor. In virtual consultation, the patient can be diagnosed and can directly receive the prescription. Here, the already existing login credentials increase the efficiency of diagnosing and prescribing drugs for both patient and pharmacist. Another option is, that myMedication can be integrated into already existing Telemedicine applications, such as Medgate. 
