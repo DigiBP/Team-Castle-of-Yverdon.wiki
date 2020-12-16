@@ -62,19 +62,31 @@ To test the url and see if the process works we used Postman. The url from the f
 
 In the tab "Body" the relevant code was implemented to see if the variables are connected. When sending the request we received the following output and could start implementing the process into Camunda.
 
-**add response login request postman inkl. body**
+```
+{
+ "firstname": "Peter",
+ "lastname": "Muster",
+ "address": "Strasse 1",
+ "ZIPCode": "4055",
+ "City": "Basel",
+ "eMail": "peter@muster.ch",
+ "Password": "Password"
+}
+```
 
 ## Step 4: Integrate API in Camunda Modeler
 Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "LoginData". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
 
 * url. For the Script the following Code was used:
 
-`out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
-});`
+`https://hook.integromat.com/6uf91j5w9dc7aju2d8vhe8sm0rzajivp`
 
 <img src="https://user-images.githubusercontent.com/62790943/102012707-433fde00-3d4c-11eb-9038-e4abeb2250fd.png" width="250" />
 
 * payload
+
+`out = JSON.stringify({"firstname": firstname,"lastname": lastname,"address": address,"ZIPCode": ZIPCode,"City": City,"eMail": eMail,"Password": Password
+});`
 
 <img src="https://user-images.githubusercontent.com/62790943/102012712-50f56380-3d4c-11eb-997c-d78b8be3e49a.png" width="250" />
 
