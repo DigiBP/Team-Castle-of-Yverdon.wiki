@@ -19,4 +19,6 @@
 
 ### [Future Implementations](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Future-Implementation)
 
+### [Conclusion](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Conclusion)
+
 ### [Our Team](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Our-Team)
