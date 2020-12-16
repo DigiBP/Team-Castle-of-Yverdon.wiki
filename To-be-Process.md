@@ -1,10 +1,12 @@
 # To-be Model
 
-The to-be model is designed to improve the existing process model and depicts a vision of the ideal process. The efficacy of the process is improved by the complete automation of individual service tasks and **the support of other processes with digitalization**. The new process improves the data organisation of pharmacies and healthcare insurances.
+The to-be model is designed to improve the existing process model and depicts a vision of the ideal process. The efficacy of the process is improved by the complete automation of individual service tasks and **the support of other processes with digitalization**. The new process improves the data organisation of pharmacies and healthcare insurances. The overall digitalized process for the proposed model is shown in the figure below. 
+
+![Digital Pharmacy To-Be](https://user-images.githubusercontent.com/73234383/102336487-82ab3c00-3f91-11eb-8145-2c06836f3271.png)
 
 ## Log-in
 
-The overall digitalization process for our proposed model is shown in the figure below. The login service enhances the customer experience. Users register their personal details and billing information. This information is stored in our local database. This helps to make the overall drug purchase process much easier and less time consuming for the users. 
+The login service enhances the customer experience. Users register their personal details and billing information. This information is stored in our local database. This helps to make the overall drug purchase process much easier and less time consuming for the users. 
 
 ## Search Medication
 
@@ -19,8 +21,6 @@ In the scan and upload functionality, users can directly upload the prescription
 ## Payment Process
 
 Once the medication and pharmacy have been selected, the medication can be collected from the appropriately selected pharmacy. Pharmacists explain the use of the drug, before handing it out and then initiate the payment process accordingly.
-
-![Digital Pharmacy To-Be](https://user-images.githubusercontent.com/73234383/102336487-82ab3c00-3f91-11eb-8145-2c06836f3271.png)
 
 ## Annotation
  
