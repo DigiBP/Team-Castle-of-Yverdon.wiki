@@ -1,6 +1,8 @@
 # Introduction to MyMedication
 
-Imagine you have just been to the doctor and you can directly check out the nearest pharmacy that has your drugs ready to sell over-the-counter. Our digitalized improved process sends your prescription and insurance information directly to the pharmacy's system. All you do is collecting your drugs and receiving a brief clarification on how to use the drugs (given your pre-illness or health status). Your payment is completed in the background, once you have collected the drugs. _It has never been easier!_
+Imagine you have just been to the doctor and you can directly check out the nearest pharmacy that has your drugs ready to sell over-the-counter. Our digitalized improved process sends your prescription and insurance information directly to the pharmacy's system. All you do is collecting your drugs and receiving a brief clarification on how to use the drugs (given your pre-illness or health status). Your payment is completed in the background, once you have collected the drugs. _It has never been easier!
+
+In this project, the digitalization of the drug purchase process has been analysed. The current processes in the pharmacy and current user experience were considered in this analysis. We implemented the login service and automated the drug search process based on the user's location. Functionalities such as uploading prescription into the digital pharmacy could be implemented were not in the scope of this project and could be implemented in future projects at FHNW. The user information and product availability status is stored in Google sheets. 
 
 1. [As-is Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/As--is-Model)
 
