@@ -2,7 +2,7 @@
 
 The to-be model is designed to improve the existing process model and depicts a vision of the ideal process. The efficacy of the process is improved by the complete automation of individual service tasks and **the support of other processes with digitalization**. The new process improves the data organisation of pharmacies and healthcare insurances.
 
-## Log-in
+## Log-in
 
 The overall digitalization process for our proposed model is shown in the figure below. The login service enhances the customer experience. Users register their personal details and billing information. This information is stored in our local database. This helps to make the overall drug purchase process much easier and less time consuming for the users. 
 
