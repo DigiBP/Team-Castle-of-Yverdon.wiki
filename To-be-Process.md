@@ -20,10 +20,10 @@ In the scan and upload functionality, users can directly upload the prescription
 
 Once the medication and pharmacy have been selected, the medication can be collected from the appropriately selected pharmacy. Pharmacists explain the use of the drug, before handing it out and then initiate the payment process accordingly.
 
-## Annotation
+![Digital Pharmacy To-Be](https://user-images.githubusercontent.com/73234383/102336487-82ab3c00-3f91-11eb-8145-2c06836f3271.png)
+
+## Annotation
  
 Within the scope of this project, we focused on the login and search process and have developed a prototype that includes some elements of this "to-be"-process. 
 
 The login process is modelled as described above, whereas, we split the search process into "Add Medication" and "Get Availability" processes. The distinction and naming of these processes are made from the viewpoint of the workflow process.
-
-![Digital Pharmacy To-Be](https://user-images.githubusercontent.com/73234383/102336487-82ab3c00-3f91-11eb-8145-2c06836f3271.png)
