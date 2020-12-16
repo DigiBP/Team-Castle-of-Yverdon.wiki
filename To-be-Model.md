@@ -1,6 +1,6 @@
 # To-be Model
 
-The to-be model is designed to improve the existing process model and depicts a vision of the ideal process. The efficiency of the process is improved by the complete automation of individual service tasks and **the support of other processes with digitalization**. The new process improves the data organisation of pharmacies and healthcare insurances. The overall digitalized process for the proposed model is shown in the figure below. 
+The to-be model is designed to improve the existing process model and depicts a vision of the ideal process. The efficiency of the process is improved by the complete automation of individual service tasks. The new process improves the data organisation of pharmacies and healthcare insurances. The overall digitalized process for the proposed model is shown in the figure below. 
 
 ![Digital Pharmacy To-Be](https://user-images.githubusercontent.com/73234383/102336487-82ab3c00-3f91-11eb-8145-2c06836f3271.png)
 
