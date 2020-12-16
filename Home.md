@@ -4,7 +4,7 @@ Imagine you have just been to the doctor and you can directly check out the near
 
 1. [As-is Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/As--is-Model)
 
-2. [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Process)
+2. [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Model)
 
 3. Technical Implementation - What we did
 
