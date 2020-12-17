@@ -1,4 +1,4 @@
-# The myMedication Prototype
+# Creating the myMedication Prototype
 
 We decided to develop a prototype to illustrate the user experience of myMedication. In the following, the procedure of developing the prototype and description of the use of the prototype will provide a better understanding of myMedication.
 
@@ -14,15 +14,14 @@ We decided to develop a prototype to illustrate the user experience of myMedicat
 ### Figma - a UX Tool
 The prototype for myMedication was developed on [Figma](http://figma.com), a UX tool. Figma allows building wireframes and clickable prototypes for different media easily.
 
-### Creating myMedication - a smartphone application
+### Creating a smartphone application
 myMedication is developed as a smartphone application, as it allows you to interact with it flexibly, at any time also outside of your home. It is easy to use and saves time, as it provides you with the option to pick-up the medication, or it lets you have it delivered to your home. The prototype provides a great look and feel of the services our team achieved to deliver a seamless service. 
 
 <img src="https://user-images.githubusercontent.com/73234383/102463666-afbc2500-404b-11eb-84b2-21f515c8dafb.png" width="1000" />
 
-### This is the myMedication Prototype
+# This is the myMedication Prototype
 
 [![Start](https://user-images.githubusercontent.com/73234383/102465267-c1063100-404d-11eb-8eb2-03736b41cf83.png)](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=97%2C246%2C0.3503910303115845&scaling=scale-down)
-
 
 ## How it works
 
