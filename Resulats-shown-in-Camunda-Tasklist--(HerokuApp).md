@@ -1,4 +1,4 @@
-# Results in Camunda Tasklist
+# Camunda Tasklist
 
 After the successful integration of the Service Task we deployed the to-be model to the Camunda Tasklist in the Herokuapp. The url which was used for the deployment as well as the Login Credentials are listed below.
 
