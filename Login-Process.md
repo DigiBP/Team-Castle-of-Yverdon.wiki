@@ -6,7 +6,7 @@ The Login Process is the first step in digitalizing the to-be Model we defined. 
 * [Step 2: Create API in Integromat](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process#step-2-create-api-in-integromat)
 * [Step 3: Test Scenario on Postman](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process#step-3-test-the-scenario-in-postman)
 * [Step 4: Integrate API in Camunda Modeler](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process#step-4-integrate-api-in-camunda-modeler)
-* [Resources Login Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Login-Process/#resources-login-process)
+
 
 ## Step 1: Camunda Modeler
 As a first step, the process has to be implemented in the Camunda Modeler. The process we describe here is marked in the model below.
