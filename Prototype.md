@@ -49,4 +49,12 @@ Go to the prototype as a pharmacist [here](https://www.figma.com/proto/L2HWDk9rI
 ![Prototype_3](https://user-images.githubusercontent.com/73234383/101795428-2b781800-3b08-11eb-8cdb-e3dbe2a2ce1d.png)
 
 
+### Video
+
+
+See the video to the project's result and prototype below:
+
+[![Video](https://user-images.githubusercontent.com/73234383/102481098-8d350680-4061-11eb-81dc-acd1944c13b5.png)](https://tube.switch.ch/videos/5c47c527)
+
+
 
