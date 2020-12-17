@@ -15,7 +15,7 @@ Password: demo
 
 When starting a new process, the first task that is displayed is "Existing User". This is the task which we integrated in the Login Process. As e default it's set that the user is existing. However in this presentaiton we will show the process for a new user without an account. There fore we disselect the option and complete the task. 
 
-<img scr "https://user-images.githubusercontent.com/62790943/102458606-c4e18580-4044-11eb-9b9e-4fbb5d9e2243.png" width:"600">
+<img scr="https://user-images.githubusercontent.com/62790943/102458606-c4e18580-4044-11eb-9b9e-4fbb5d9e2243.png" width:"600">
 **Camunda 2**
 
 The next task is then opened which is called "create account". This also relates to the Login Process where the forms were implemented with the information that is needed for a new user. Expemlatory data has been added to complete the process.
