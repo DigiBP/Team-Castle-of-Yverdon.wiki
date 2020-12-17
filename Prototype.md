@@ -21,7 +21,8 @@ myMedication is developed as a smartphone application, as it allows you to inter
 
 ### This is the myMedication Prototype
 
-![Start](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=97%2C246%2C0.3503910303115845&scaling=scale-down)(https://user-images.githubusercontent.com/73234383/102465267-c1063100-404d-11eb-8eb2-03736b41cf83.png)
+[![Start](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=97%2C246%2C0.3503910303115845&scaling=scale-down)](https://user-images.githubusercontent.com/73234383/102465267-c1063100-404d-11eb-8eb2-03736b41cf83.png)
+
 
 ## How it works
 
