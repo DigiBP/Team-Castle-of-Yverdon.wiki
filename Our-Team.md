@@ -5,7 +5,7 @@ We have a diverse background with different experiences which we put into this p
 
 **Linn Rommerskirchen** is a student in Business Information Systems and works part-time at Accenture - Digital Transformation & Innovation Consulting.
 
-**Ramya Sukumaran**
+**Ramya Sukumaran** is a student part-time in Medical Informatics and working as a software developer at n'cloud.swiss.
 
 **Jale Vallone** is a student in Medical Informatics and works part-time as a Data Analyst at UBS Fund Management Switzerland. 
 
