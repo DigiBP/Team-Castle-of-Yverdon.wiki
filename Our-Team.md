@@ -8,3 +8,11 @@ We have a diverse background with different experiences which we put into this p
 **Ramya Sukumaran**
 
 **Jale Vallone** is a student in Medical Informatics and works part-time as a Data Analyst at UBS Fund Management Switzerland. 
+
+## Project Retrospectives
+
+The goal of this project was to learn how to digitalize a process. In the myMedication project we focussed on the Service Integration using Integromat and Google Sheets. 
+
+Looking back we should have started to implement and deploy smaller processes at an earlier stage instead of focussing on the complete functionality of the to-be process. Moreover we could have made better use of the GitHub page, espacially the "Projects" tab. But as this page is new for all of our team members we will take this with us for future projects. Apart from this the collaboration ran smoothly and we managed to split the tasks between the team members for better time management.
+
+All in all with a larger time frame we would be looking forward to further implement our ideas and complete the to-be model we thought of in the starting phase of the project.
