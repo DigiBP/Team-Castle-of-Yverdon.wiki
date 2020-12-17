@@ -11,8 +11,8 @@ We have a diverse background with different experiences which we put into this p
 
 ## Project Retrospectives
 
-The goal of this project was to learn how to digitalize a process. In the myMedication project we focussed on the Service Integration using Integromat and Google Sheets. 
+The goal of this project was to learn how to digitalize a process. In the myMedication project, we focussed on the Service Integration using Integromat and Google Sheets. 
 
-Looking back we should have started to implement and deploy smaller processes at an earlier stage instead of focussing on the complete functionality of the to-be process. Moreover we could have made better use of the GitHub page, espacially the "Projects" tab. But as this page is new for all of our team members we will take this with us for future projects. Apart from this the collaboration ran smoothly and we managed to split the tasks between the team members for better time management.
+Looking back, we could have started to implement and deploy smaller processes at an earlier stage instead of focussing on the complete functionality of the to-be process. Moreover, we could have made better use of the GitHub page, especially the "Projects" tab. But as GitHub is new for all of our team members, we will take this as "lessons learned" with us for future projects. Apart from this, the collaboration ran smoothly, and we managed to split the tasks between the team members for better time management.
 
-All in all with a larger time frame we would be looking forward to further implement our ideas and complete the to-be model we thought of in the starting phase of the project.
+All in all, with a larger time frame, we would be looking forward to implementing our ideas further and complete the to-be model we thought of in the starting phase of the project.
