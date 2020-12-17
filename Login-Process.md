@@ -67,7 +67,7 @@ In the tab "Body" the relevant code was implemented to see if the variables are 
  "firstname": "Peter",
  "lastname": "Muster",
  "address": "Strasse 1",
- "ZIPCode": "4055",
+ "ZIPCode": "4053",
  "City": "Basel",
  "eMail": "peter@muster.ch",
  "Password": "Password"
