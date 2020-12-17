@@ -2,7 +2,7 @@
 
 Now, that we entered the medication we search in the previous process, we would like to know in which pharmacy it is available - based on the ZIP-code we entered in the registration process. 
 
-The **Get Availability Process** sends the medicine's availability back to the customer (after it was stored on the Google Sheet, see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below it is described, how this service was integrated using Integromat, Postman, and Camunda Modeler.
+The **Get Availability Process** sends the medicine's availability back to the customer (after it was stored on the Google Sheet, see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below, it is described how this service was integrated using Integromat, Postman, and Camunda Modeler.
 
 <img src="https://user-images.githubusercontent.com/73234383/101750791-c99bbc00-3acf-11eb-9406-6e6d3a89311c.png" width="1000" />
 
@@ -30,7 +30,7 @@ Below, both examples are shown in the screenshot.
 
 ## Step 2: Create API in Integromat
 
-The implementation of an Integromat scenario was built with five services. In comparison to the Pizza Service, we added an additional service that reads a specific value (key) and then, similar to VLOOKUP, it searches in a next service the appropriate row. The scenario is closed again with a webhook response, as we work with the GET method in the *Get Availability Process*.
+The implementation of an Integromat scenario was built with five services. In comparison to the Pizza Service, we added an additional service that reads a specific value (key) and then, similar to VLOOKUP. It searches in the next service the appropriate row. The scenario is closed again with a webhook response, as we work with the GET method in the *Get Availability Process*.
 
 <img src="https://user-images.githubusercontent.com/73234383/101773813-936d3500-3aed-11eb-9546-0f71a166ea7b.png" width="1000" />
 
@@ -42,11 +42,11 @@ The implementation of an Integromat scenario was built with five services. In co
 
 <img src="https://user-images.githubusercontent.com/73234383/101774939-0f1bb180-3aef-11eb-9ce4-287bf9aa61cb.png" width="500" />
 
-* Now, as the key holds the connection to the newest added medication, we will search the row by using this key in the [Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing) spreadsheet: We set the filter to **City, ZIP-Code exists** and **key** (which we copied from the profile list) **is equal to the "7. Value" (key)** (from Google Sheets - Get a Cell).
+* Now, as the key holds the connection to the newest added medication, we will search the row by using this key in the [Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing) spreadsheet: We set the filter to **City, ZIP-Code exists**, and **key** (which we copied from the profile list) **is equal to the "7. Value" (key)** (from Google Sheets - Get a Cell).
 
 <img src="https://user-images.githubusercontent.com/73234383/101773821-95cf8f00-3aed-11eb-90a0-e8e5731e0459.png" width="500" />
 
-* So far, we were able to retrieve the key and use it to search the appropriate row. With the row number, we can refer to the outcome (column F) in this row and aggregate its text.  
+* So far, we were able to retrieve the key (in this example the key-value is 845) and use it to search the appropriate row. With the row number, we can refer to the outcome (column F) in this row and aggregate its text.  
 
 <img src="https://user-images.githubusercontent.com/73234383/101773824-96682580-3aed-11eb-919a-f7d8e75ab10a.png" width="500" />
 
@@ -60,7 +60,7 @@ The implementation of an Integromat scenario was built with five services. In co
 
 ## Step 3: Test Scenario on Postman
 
-Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` and whether it will send the response successfully. Luckily, in our case, it worked and it sends the response: *NeoCitran is not available at Amavita Apotheke Gundeli.*.
+Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr4wda3442fuqv5j3d1z3ks` and whether it will send the response successfully. Luckily, in our case, it worked, and it sends the response: *NeoCitran is not available at Amavita Apotheke Gundeli.*.
 ```
 {
 "medicationList":"NeoCitran is not available at Amavita Apotheke Gundeli"
@@ -70,10 +70,12 @@ Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr
 
 ## Step 4: Integrate API in Camunda Modeler
 
-Having successfully created an API connected to a data structure on Google Sheets, which both seem to be running, and having an HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the Teams instantiation:
+Having successfully created an API connected to a data structure on Google Sheets, which both seem to be running, and having an HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the teams instantiation:
 
 * Deployment endpoint: `https://castle-of-yverdon.herokuapp.com/rest/deployment/create`
 <img src="https://user-images.githubusercontent.com/73234383/101783267-578c9c80-3afa-11eb-83de-5e934aa2284a.png" width="750" />
+
+The results of our process and prototype are shown and described in the next chapter [**Camunda Tasklist (HerokuApp)**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Results-shown-in-Camunda-Tasklist--(HerokuApp)) and [**myMedication - Building a Prototype**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
 
 [Go up again](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process)
