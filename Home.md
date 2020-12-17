@@ -4,6 +4,8 @@ Imagine you have just been to the doctor and you can directly check out the near
 
 In this project, the digitalization of the drug purchase process has been analysed. The current processes in the pharmacy and current user experience were considered in this analysis. We implemented the login service and automated the drug search process based on the user's location. Functionalities such as uploading prescription into the digital pharmacy could be implemented were not in the scope of this project and could be implemented in future projects at FHNW. The user information and product availability status is stored in Google sheets. 
 
+The project's deliverables are stored here in the [repository](https://github.com/DigiBP/Team-Castle-of-Yverdon/tree/master/Deliverables).
+
 1. [As-is Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/As--is-Model)
 
 2. [To-be Model](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/To-be-Model)
