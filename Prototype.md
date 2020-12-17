@@ -44,11 +44,6 @@ From a user experience perspective, there is not much interaction required for t
 
 Go to the prototype as a pharmacist [here](https://www.figma.com/proto/L2HWDk9rIVLYakQXMwtE1Z/QR-Pick-up-Medication?node-id=6%3A15&scaling=scale-down)
 
-### Overview of the prototype
-
-![Prototype_3](https://user-images.githubusercontent.com/73234383/101795428-2b781800-3b08-11eb-8cdb-e3dbe2a2ce1d.png)
-
-
 ### Video
 
 
