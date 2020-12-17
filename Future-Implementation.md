@@ -14,11 +14,11 @@ The process that we developed could be improved by
 
 <img src="https://user-images.githubusercontent.com/73234383/102343607-0c133c00-3f9b-11eb-90e3-c7a4c17f56fc.png" width="500"/>
 
-*Pryv illustration from [Pryv](https://www.pryv.com/)*
+*Pryv illustration from Pryv*
 
-* **Ecosystem & Platform economy**: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on Pryv, myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
+* **Ecosystem & Platform economy**: myMedication could enter the digital health ecosystem in Switzerland and become a nation-wide system to connect patients, doctors, pharmacies, and health insurances. It has a unique value proposition its flexibility. By setting up a database on [Pryv](https://www.pryv.com/), myMedication would even comply with the often-feared data management, increase the data privacy and flexibility on all levels.
 
-* **Vaccination**: The vaccination process during crisis situations like the current Covid-19 pandemic could be managed easily by using our application. The appointment booking can be made online at convenient locations and the vaccination process for the patients can be completed entirely without flocking to the hospitals. 
+* **Vaccination**: The vaccination process during crisis situations like the current Covid-19 pandemic could be managed easily by using our application. The appointment booking can be made online at convenient locations and the vaccination process for the patients can be completed entirely without flocking to the hospitals, e.g. in Basel, the governing council announced "to get vaccinated, online registration and an appointment in advance will be required.", see [here](https://www.medien.bs.ch/nm/2020-coronavirus-ausgabenbewilligung-fuer-kantonales-impfzentrum-und-start-seines-aufbaus-rr.html).
 
 * **Telemedicine**: Telemedicine is useful in case the patient cannot directly visit the doctor. In virtual consultation, the patient can be diagnosed and can directly receive the prescription. Here, the already existing login credentials increase the efficiency of diagnosing and prescribing drugs for both patient and pharmacist. Another option is, that myMedication can be integrated into already existing Telemedicine applications, such as [Medgate](https://www.medgate.ch/de-ch/Default.aspx). 
 
