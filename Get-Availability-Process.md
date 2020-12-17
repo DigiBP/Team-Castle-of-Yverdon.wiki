@@ -70,12 +70,12 @@ Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr
 
 ## Step 4: Integrate API in Camunda Modeler
 
-Having successfully created an API connected to a data structure on Google Sheets, which both seem to be running, and having an HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the teams instantiation:
+Having successfully created an API connected to a data structure on Google Sheets, which both seem to be running, and having an HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the team's instantiation:
 
 * Deployment endpoint: `https://castle-of-yverdon.herokuapp.com/rest/deployment/create`
 <img src="https://user-images.githubusercontent.com/73234383/101783267-578c9c80-3afa-11eb-83de-5e934aa2284a.png" width="750" />
 
-The results of our process and prototype are shown and described in the next chapter [**Camunda Tasklist (HerokuApp)**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Results-shown-in-Camunda-Tasklist--(HerokuApp)) and [**myMedication - Building a Prototype**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
+The results of our process and prototype are shown and described in the next chapter [**Camunda Tasklist (HerokuApp)**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Results-shown-in-Camunda-Tasklist--(HerokuApp)) and [**myMedication - Building a Prototype**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype).
 
 
 [Go up again](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Get-Availability-Process)
