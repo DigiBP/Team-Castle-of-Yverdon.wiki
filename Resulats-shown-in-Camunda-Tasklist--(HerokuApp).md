@@ -33,6 +33,4 @@ The following output will then be displayed to firsly show the closest apothecar
 <img src="https://user-images.githubusercontent.com/62790943/102458741-f8bcab00-4044-11eb-8a9a-f9b117243ed0.png" width="800" />
 <img src="https://user-images.githubusercontent.com/62790943/102458783-040fd680-4045-11eb-9349-a7a1003c357d.png" width="800" />
 
-For more information on how we plan to further extend this project in the future, please have a look at the "Future Implementations". 
-
-
+For more information on how we plan to further extend this project in the future, please have a look at the [Future Implementations](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Future-Implementation).
