@@ -100,7 +100,3 @@ Now that the Service Integration is set up this can be implemented in the Camund
 
 
 The whole process was then deployed to the Herokuapp and tested and works as planned. From this we went on the digitalize the process further.
-
-## Resources Login Process
-Integromat Blueprint Login Process
-Postman Login Process
