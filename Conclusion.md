@@ -9,7 +9,8 @@ The process to purchase medication for a customer can be tedious. Digitalization
 * an online process and the medication can be collected afterwards at the nearest pharmacy
 * storage of customer information for future purchases
 
+With the proposed method, customers can register and store their details in the digital pharmacy for future use. Registered customers can search for the required drugs in the digital pharmacy and locate the nearest store to purchase the drug. After locating the pharmacy that has the medication in stock, customers can go ahead with the purchase process (in case of generic drugs) using the stored payment details in the digital pharmacy. In the case of a prescribed drug, the customer can upload the prescription into myMedication and go ahead with the payment process. The drug can be collected later from the pharmacy. 
 
 ## Future Implementations
 
-Future implementations would entail the other services, such as uploading of the prescription either by patient or doctor and the payment process, which would provide a fully digitalized full value chain. Further implementations, opportunities and collaborations are to incorporate the management of Covid-19 vaccination or implement virtual consultation processes into myMedication. Further, myMedication is possible to be extended with other existing services and become part of the Swiss digital health ecosystem.  
+Future implementations would entail the other services, such as uploading of the prescription either by patient or doctor and the payment process, which would provide a fully digitalized full value chain. Further implementations, opportunities and collaborations are to incorporate the management of Covid-19 vaccination or implement virtual consultation processes into myMedication. Further, myMedication is possible to be extended with other existing services and become part of the Swiss digital health ecosystem. 
