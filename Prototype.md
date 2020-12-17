@@ -18,8 +18,7 @@ The prototype for myMedication was developed on [Figma](http://figma.com), a UX 
 myMedication is developed as a smartphone application, as it allows you to interact with it flexibly, at any time also outside of your home. It is easy to use and saves time, as it provides you with the option to pick-up the medication, or it lets you have it delivered to your home. The prototype provides a great look and feel of the services our team achieved to deliver a seamless service. 
 
 <img src="https://user-images.githubusercontent.com/73234383/102463666-afbc2500-404b-11eb-84b2-21f515c8dafb.png" width="1000" />
-
-Below you can find a few screenshots of the prototype. Unfortunately, the prototype cannot be embedded into GitHub.
+(https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=97%2C246%2C0.3503910303115845&scaling=scale-down)
 
 ## How it works
 
@@ -45,4 +44,6 @@ From a user experience perspective, there is not much interaction required for t
 Go to the prototype as a pharmacist [here](https://www.figma.com/proto/L2HWDk9rIVLYakQXMwtE1Z/QR-Pick-up-Medication?node-id=6%3A15&scaling=scale-down)
 
 ![Prototype_3](https://user-images.githubusercontent.com/73234383/101795428-2b781800-3b08-11eb-8cdb-e3dbe2a2ce1d.png)
+
+
 
