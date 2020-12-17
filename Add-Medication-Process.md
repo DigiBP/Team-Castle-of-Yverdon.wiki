@@ -1,6 +1,6 @@
 # Add Medication Process: Service Integration
 
-After successfully testing the Login Process the next step is to implement the "Add Medication" process. Within this part the client can enter the medication needed and it will be linked to the client in a database. The database we chose was to built a Google Sheet to store the information.
+After successfully testing the Login Process, the next step is to implement the "Add Medication" process. Within this part, the user can enter the medication needed and it will be linked to the client in a database. The database we chose was to built a Google Sheet to store the information.
 
 ![addmedprocess](https://user-images.githubusercontent.com/62790943/102010682-ed653900-3d3f-11eb-8c72-c2b8f9ca9485.png)
 
@@ -39,7 +39,7 @@ To finish the scenario the tool "Webhook response" is used in Integromat. The re
 <img src="https://user-images.githubusercontent.com/62790943/102012284-cc094a80-3d49-11eb-8622-befb7ab9c334.png" width="500" />
 
 ### Step 3: Test Scenario on Postman
-To test the url and see if the process works we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added.
+To test the url and see if the process works, we used Postman. The url from the first Webhook was copied and then pasted in the Postman in a POST request. In the tab "Header" the standard Key "Content-Type" with the value "application/json" was added.
 
 <img src="https://user-images.githubusercontent.com/62790943/102012395-4934bf80-3d4a-11eb-8231-dd6ebec14e62.png" width="1000" />
 
@@ -54,7 +54,7 @@ After the request was sent we received the following message which shows that th
 <img src="https://user-images.githubusercontent.com/73234383/102378449-1b5baf00-3fc6-11eb-8256-49727b763d42.png" width="1000" />
 
 ### Step 4: Integrate API in Camunda Modeler
-Now that the Service Integration is set up this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "Ad medication to profile". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
+Now that the Service Integration is set up, this can be implemented in the Camunda Modeler. The following properties were added in the Service Task "Ad medication to profile". There we used the Implementation "Connector". The following Input Parameters were added to connect Camunda to Integromat.
 
 * method
 <img src="https://user-images.githubusercontent.com/62790943/102012531-4c7c7b00-3d4b-11eb-8e43-17c6f78db3ae.png" width="250" />
