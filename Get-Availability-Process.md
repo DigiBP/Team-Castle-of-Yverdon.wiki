@@ -1,6 +1,8 @@
 # Get Availability Process: Service Integration
 
-The **Get Availability Process** sends the availability of the typed medication back to the customer (after it was stored on the Google Sheet, see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below it is described, how this service was integrated using Integromat, Postman, and Camunda Modeler.
+Now, that we entered the medication we search in the previous process, we would like to know in which pharmacy it is available - based on the ZIP-code we entered in the registration process. 
+
+The **Get Availability Process** sends the medicine's availability back to the customer (after it was stored on the Google Sheet, see in the [**Add Medication Process**](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). In the following steps below it is described, how this service was integrated using Integromat, Postman, and Camunda Modeler.
 
 <img src="https://user-images.githubusercontent.com/73234383/101750791-c99bbc00-3acf-11eb-9406-6e6d3a89311c.png" width="1000" />
 
@@ -18,7 +20,7 @@ Before starting with creating the API and the Integration of Camunda and Integro
 
 <img src="https://user-images.githubusercontent.com/73234383/101771495-52275600-3aea-11eb-9813-ce0c74c4a373.png" width="500" />
 
-2. In the MedicineList, [Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing), we take the profile list [Profile]() look up the pharmacy, City, ZIP-Code, and availability in the [Availability_Medicine](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing). The *outcome* will be the response the user will receive, it is concatenated as followed 
+2. In the MedicineList ([Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing)), we take the profile list [Profile]() look up the pharmacy, City, ZIP-Code, and availability in the [Availability_Medicine](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing). The *outcome* will be the response the user will receive, it is concatenated as followed 
 * if Availability = **No**, then it shows "***Medication** is not available at **Pharmacy Name**.*"
 * if Availability = **Yes**, then it shows "***Pharmacy Name** is your closest pharmacy in **City, ZIP-Code**. **Medication** is not available at **Pharmacy Name**.*"
 
@@ -36,11 +38,11 @@ The implementation of an Integromat scenario was built with five services. In co
 
 <img src="https://user-images.githubusercontent.com/73234383/101773817-949e6200-3aed-11eb-91db-422db315a804.png" width="500" />
 
-* The second service is the **Google Sheets - Get a Cell**. In this service, we **get** the cell's value, which has been freshly updated in the [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). This means with that each newly added medication creates a unique key, which (1) is stored in the user's profile list and (2) the cell A1 is updated always holds the newest key in the [Google Sheet](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=699696812):
+* The second service is the **Google Sheets - Get a Cell**. In this service, we **get** the cell's value, which has been freshly updated in the [Add Medication Process](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Add-Medication-Process)). This means that each newly added medication creates a unique key, which (1) is stored in the user's profile list and (2) the cell A1 always holds the newest key in the [Google Sheet](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit#gid=699696812):
 
 <img src="https://user-images.githubusercontent.com/73234383/101774939-0f1bb180-3aef-11eb-9ce4-287bf9aa61cb.png" width="500" />
 
-* Now, as the key holds the connection to the newest added medication, we will search the row by using this key in the [Availability4User]() spreadsheet: We set the filter to **City, ZIP-Code exists** and **key** (which we copied from the profile list) **is equal to the key** (from Google Sheets - Get a Cell).
+* Now, as the key holds the connection to the newest added medication, we will search the row by using this key in the [Availability4User](https://docs.google.com/spreadsheets/d/1kbUy1Ex79JcaqslG_-_HyvrQcW24TcFzvxod2iRRp9g/edit?usp=sharing) spreadsheet: We set the filter to **City, ZIP-Code exists** and **key** (which we copied from the profile list) **is equal to the "7. Value" (key)** (from Google Sheets - Get a Cell).
 
 <img src="https://user-images.githubusercontent.com/73234383/101773821-95cf8f00-3aed-11eb-90a0-e8e5731e0459.png" width="500" />
 
@@ -48,7 +50,7 @@ The implementation of an Integromat scenario was built with five services. In co
 
 <img src="https://user-images.githubusercontent.com/73234383/101773824-96682580-3aed-11eb-919a-f7d8e75ab10a.png" width="500" />
 
-* The **webhook response** is necessary, as we want to send the outcome as output to the user. Therefore, we set the body (see below), in which it **4.text** refers to the aggregated text, e.g. *NeoCitran is not available at Amavita Apotheke Gundeli.*.
+* The **webhook response** is necessary, as we want to send the outcome as an output to the user. Therefore, we set the body (see below), in which **4.text** refers to the aggregated text, e.g. *NeoCitran is not available at Amavita Apotheke Gundeli.*.
 ```
 {
 "medicationList":"{{4.text}}"
@@ -68,7 +70,7 @@ Using Postman allows us to test the URL `https://hook.integromat.com/srxj3e32nbr
 
 ## Step 4: Integrate API in Camunda Modeler
 
-Having successfully created an API connected to a data structure on Google Sheets, which both seems to be running, and having a HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the Teams instantiation:
+Having successfully created an API connected to a data structure on Google Sheets, which both seem to be running, and having an HTTP GET request in place, we implement the service integration with the Camunda Modeler. For this, we copied the GET URL and pasted into the service task **Show Availability**. Then we deployed the process to the Teams instantiation:
 
 * Deployment endpoint: `https://castle-of-yverdon.herokuapp.com/rest/deployment/create`
 <img src="https://user-images.githubusercontent.com/73234383/101783267-578c9c80-3afa-11eb-83de-5e934aa2284a.png" width="750" />
