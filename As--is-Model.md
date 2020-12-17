@@ -1,10 +1,13 @@
-### The current process
-In the current legacy process of pharmacy business, the process starts with the patient visiting the doctor for getting prescription or pharmacy for non-prescribed medicine. The patients show the prescription from the doctor to the pharmacist in case of prescribed drugs or asks for a non-prescribed drug suitable to cure a specific condition. 
+### The As-is process
 
-The pharmacist collects all the patient information related to billing. If the patient information is not available in the database, the collected information would be stored for future purpose. Then the pharmacist would look for the availability of the requested drug. If the drug is available, the pharmacist would hand over the drug along with description of the usage. Then the billing process is completed based on the insurance terms. 
+In the current process of pharmacy, patients in Switzerland have two options when they do not feel well. 
+* They can visit their doctor to be diagnosed based on their symptoms and get a prescription, which they can show to the pharmacist, to get the prescribed medicine. 
+* They can also go to the pharmacy, describe their symptoms, and then they receive non-prescribed medicine suitable to cure their condition. 
 
-In case, the drug is not available in the pharmacy, the patient has to search for another pharmacy to get the drug and  the whole process takes over again. 
+Then the pharmacist collects all the patient's personal information and billing information (incl. insurance information). If the patient information is not available in the database, the collected information is stored for future purpose. Then the pharmacist checks the availability of the requested drug. If the drug is available, the pharmacist will hand it over along with a usage instruction. Then the billing process is completed according to the insurance terms. 
 
-### Camunda Model of current process
+In case, the medicine is not available in the pharmacy, the patient either decides to take a similar medicine or to search for another pharmacy to get the medicine, and the entire process takes over again. 
+
+### Camunda Model of the current process
 
 ![AsisModelCamunda](https://user-images.githubusercontent.com/62790943/101617119-8890a280-3a10-11eb-9432-6820aab1e77f.png)
