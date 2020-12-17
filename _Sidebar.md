@@ -17,7 +17,7 @@
 
 ### Results
 
- [Camunda Tasklist in HerokuApp](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Resulats-shown-in-Camunda-Tasklist--(HerokuApp))
+ [Camunda Tasklist in HerokuApp](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Results-shown-in-Camunda-Tasklist--(HerokuApp))
 
  [myMedication: Building a Prototype](https://github.com/DigiBP/Team-Castle-of-Yverdon/wiki/Prototype)
 
