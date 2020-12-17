@@ -23,9 +23,7 @@ myMedication is developed as a smartphone application, as it allows you to inter
 
 [![Start](https://user-images.githubusercontent.com/73234383/102465267-c1063100-404d-11eb-8eb2-03736b41cf83.png)](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=97%2C246%2C0.3503910303115845&scaling=scale-down)
 
-## How to use it
-
-### As a user
+## How it is used by a user
 
 * **Start page**: You can either sign up or log in
 * **Register**: In our example, you register with your `email`, `password`, and `ZIP-Code, City`, and then click **next**
@@ -38,13 +36,15 @@ myMedication is developed as a smartphone application, as it allows you to inter
 
 Go to the prototype as a user [here](https://www.figma.com/proto/Ur9Pmfhpo08mw6WIeQoRsz/myMedication?node-id=1%3A2&viewport=-4082%2C-567%2C0.7555171251296997&scaling=scale-down)
 
-### As a pharmacist
+## How it is used by a pharmacist
 From a user experience perspective, there is not much interaction required for the pharmacist. Once the customer arrives at the pharmacy and presents the reservation and QR Code, the pharmacist can scan the QR Code. In this example, it opens the pick-up medication window:
 
 * **Pick Up Medication**: A list of your reservations at the pharmacy is shown to the pharmacist. Before submitting the confirmation, that the medication has been picked up, the pharmacist must confirm that *you have been instructed with the use of the medication*
 * **Second confirmation - Face ID**: In this example, the procedure is only continued with the Face ID (considering data privacy of individual persons, other methods such as PIN-Codes are also possible). This function guarantees that only authorized people can hand out the medication. 
 
 Go to the prototype as a pharmacist [here](https://www.figma.com/proto/L2HWDk9rIVLYakQXMwtE1Z/QR-Pick-up-Medication?node-id=6%3A15&scaling=scale-down)
+
+### Overview of the prototype
 
 ![Prototype_3](https://user-images.githubusercontent.com/73234383/101795428-2b781800-3b08-11eb-8cdb-e3dbe2a2ce1d.png)
 
